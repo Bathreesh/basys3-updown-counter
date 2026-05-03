@@ -235,8 +235,6 @@ endmodule
 
 ## License
 
-This project is open source under the [MIT License](LICENSE).
+This project is open source under the [Hexhive](LICENSE).
 
 ---
-
-> Built with ❤️ using Verilog HDL on Digilent Basys 3 (Xilinx Artix-7)
